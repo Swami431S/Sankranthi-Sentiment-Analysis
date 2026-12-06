@@ -19,5 +19,5 @@ it is excluded from Git. Then run:
 python .\1.py
 ```
 
-The generated report is written to `sankranthi_sentiment_report.json`, which is
-also excluded from Git.
+The generated report is written to `sankranthi_sentiment_report.json`. Include
+this file in your submission when a generated report is required.

@@ -1,0 +1,420 @@
+{
+    "festival": {
+        "name": "Sankranthi 2027",
+        "year": 2027,
+        "analysis_date": "2026-12-05"
+    },
+    "overall_sentiment": {
+        "cultural": {
+            "label": "Positive",
+            "confidence": 0.9,
+            "insights": [
+                "Strong traditional observances across all five South Indian states with regional variations such as Peddha Panduga, Pongal, and Suggi Habba.",
+                "High community participation in household cleaning, kolams/muggulu, and festive culinary traditions."
+            ]
+        },
+        "business": {
+            "label": "Mixed",
+            "confidence": 0.8,
+            "insights": [
+                "Robust consumer retail rush, homecoming travel, and market demand for festive goods like sugarcane, jaggery, and textiles.",
+                "Supply-side cost pressures with rising retail prices for essential food items like rice in states such as Tamil Nadu and Karnataka."
+            ]
+        },
+        "harvesting": {
+            "label": "Mixed",
+            "confidence": 0.75,
+            "insights": [
+                "Celebration of the completion of the main agricultural and harvest cycles.",
+                "Challenges noted from weather uncertainties, rainfall shortfalls, and crop yield pressures affecting specific commodities."
+            ]
+        }
+    },
+    "state_reports": [
+        {
+            "state": "Andhra Pradesh",
+            "business_regions": [
+                {
+                    "region": "Coastal & Delta",
+                    "cities": [
+                        "Vijayawada",
+                        "Guntur",
+                        "Godavari",
+                        "Visakhapatnam"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                },
+                {
+                    "region": "Rayalaseema",
+                    "cities": [
+                        "Tirupati",
+                        "Kurnool"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.9,
+                "insights": [
+                    "Observed as a multi-day festival called Peddha Panduga starting with Bhogi on January 14, followed by Sankranti and Kanuma.",
+                    "Traditions include bhogi mantalu, bhogi pallu, colorful muggulu, and cattle worship."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Positive",
+                "confidence": 0.85,
+                "insights": [
+                    "Coastal Andhra marks the occasion as a major homecoming and consumer spending driver.",
+                    "High demand for festive retail, food, and transport services during the extended weekend."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.75,
+                "insights": [
+                    "Harvest season coincides with increased Kharif arrivals of paddy, maize, and cotton.",
+                    "Market oversupply conditions in some districts pushed open market prices below MSP, prompting requests for support schemes."
+                ]
+            },
+            "business_opportunities": [
+                "High-volume retail promotions and FMCG rural distributor incentives.",
+                "Transportation and travel bookings catering to homecoming families."
+            ],
+            "business_risks": [
+                "Falling open market prices due to temporary agricultural oversupply.",
+                "Climate uncertainty impacting yield and output targets."
+            ],
+            "evidence_ids": [
+                "T-AP-001",
+                "T-AP-004",
+                "T-AP-006",
+                "T-AP-008",
+                "T-AP-009"
+            ]
+        },
+        {
+            "state": "Telangana",
+            "business_regions": [
+                {
+                    "region": "Central & Northern",
+                    "cities": [
+                        "Hyderabad",
+                        "Warangal",
+                        "Karimnagar",
+                        "Nizamabad",
+                        "Khammam"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.9,
+                "insights": [
+                    "Celebrated with overlapping Sankranti customs including rangoli, kite flying, and festive cooking.",
+                    "Community gatherings and traditional prayer rituals mark the three-to-four-day window."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Positive",
+                "confidence": 0.85,
+                "insights": [
+                    "Markets in Hyderabad witness high festive rush with crowds purchasing rangoli colors, muggu powder, and decorative items.",
+                    "Strong retail engagement across food and agricultural produce segments."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.75,
+                "insights": [
+                    "Early new-crop Kharif arrivals such as maize and paddy flow into mandis.",
+                    "Some reduction in crop areas and yield risks noted due to uneven rainfall distribution."
+                ]
+            },
+            "business_opportunities": [
+                "Urban and semi-urban retail promotions for festive samagri and decorative items.",
+                "Procurement and inventory strategies capitalizing on staggered crop arrivals."
+            ],
+            "business_risks": [
+                "Price softening during periods of high harvest arrivals.",
+                "Yield risks and moisture limits on early arrivals caused by late-season rain."
+            ],
+            "evidence_ids": [
+                "T-TS-001",
+                "T-TS-004",
+                "T-TS-007",
+                "T-TS-008",
+                "T-TS-009"
+            ]
+        },
+        {
+            "state": "Tamil Nadu",
+            "business_regions": [
+                {
+                    "region": "North & East",
+                    "cities": [
+                        "Chennai"
+                    ],
+                    "business_segments": [
+                        "Retail",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                },
+                {
+                    "region": "Central & South",
+                    "cities": [
+                        "Coimbatore",
+                        "Madurai",
+                        "Thanjavur",
+                        "Salem"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Food and Groceries",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.95,
+                "insights": [
+                    "Celebrated as a four-day harvest thanksgiving (Pongal) running from Bhogi to Kaanum Pongal.",
+                    "Rich cultural practices include preparing Sakkarai Pongal, creating kolams, and performing Jallikattu in regions like Madurai."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Positive",
+                "confidence": 0.85,
+                "insights": [
+                    "Significant commercial impact across fashion, FMCG, home goods, and automotive sectors.",
+                    "Busiest travel season of the year with high demand for out-of-city transport from Chennai."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.75,
+                "insights": [
+                    "Acts as the major agricultural thanksgiving for the farming year.",
+                    "Paddy arrivals fell leading up to the season, pushing retail prices higher for staples like Ponni rice ahead of the Samba harvest."
+                ]
+            },
+            "business_opportunities": [
+                "Targeted D2C festival marketing campaigns across the four days of Pongal.",
+                "Corporate gifting and retail promotions tailored to regional preferences."
+            ],
+            "business_risks": [
+                "Elevated food commodity prices straining household retail purchasing power.",
+                "Logistics and transit bottlenecks during peak holiday travel."
+            ],
+            "evidence_ids": [
+                "T-TN-002",
+                "T-TN-004",
+                "T-TN-005",
+                "T-TN-007",
+                "T-TN-009"
+            ]
+        },
+        {
+            "state": "Kerala",
+            "business_regions": [
+                {
+                    "region": "Central & Coastal",
+                    "cities": [
+                        "Kochi",
+                        "Thrissur",
+                        "Kozhikode"
+                    ],
+                    "business_segments": [
+                        "Retail",
+                        "Tourism",
+                        "Transportation",
+                        "Food and Groceries"
+                    ]
+                },
+                {
+                    "region": "High Range & Palakkad",
+                    "cities": [
+                        "Palakkad",
+                        "Idukki"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Tourism"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.85,
+                "insights": [
+                    "Observed primarily as a temple-centric occasion highlighted by the Makaravilakku festival on the Sabarimala hills.",
+                    "Thousands of pilgrims gather to witness the divine ritual light."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Neutral",
+                "confidence": 0.8,
+                "insights": [
+                    "Not considered a primary statewide public holiday or harvest festival (with Onam and Vishu taking those roles).",
+                    "Economic activity is largely concentrated around pilgrimage tourism and specific temple customs."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.7,
+                "insights": [
+                    "Spices and plantation crops like cardamom and pepper experience tight supplies and firm grower prices.",
+                    "Weather fluctuations and monsoon timing risks impact agricultural output expectations."
+                ]
+            },
+            "business_opportunities": [
+                "Hospitality and travel services catering to Sabarimala pilgrimage traffic.",
+                "Commodity trading opportunities driven by firm spice and plantation prices."
+            ],
+            "business_risks": [
+                "Lack of broad-based retail spending surge linked specifically to Sankranti.",
+                "Weather shocks and rainfall scarcity posing threats to crop yields."
+            ],
+            "evidence_ids": [
+                "T-KL-001",
+                "T-KL-004",
+                "T-KL-007",
+                "T-KL-009",
+                "T-KL-010"
+            ]
+        },
+        {
+            "state": "Karnataka",
+            "business_regions": [
+                {
+                    "region": "Southern & Old Mysore",
+                    "cities": [
+                        "Bengaluru",
+                        "Mysuru",
+                        "Mandya"
+                    ],
+                    "business_segments": [
+                        "Retail",
+                        "Food and Groceries",
+                        "Textiles",
+                        "Tourism",
+                        "Transportation"
+                    ]
+                },
+                {
+                    "region": "Northern Karnataka",
+                    "cities": [
+                        "Hubballi-Dharwad",
+                        "Belagavi"
+                    ],
+                    "business_segments": [
+                        "Agriculture",
+                        "Retail",
+                        "Tourism"
+                    ]
+                }
+            ],
+            "cultural_sentiment": {
+                "label": "Positive",
+                "confidence": 0.9,
+                "insights": [
+                    "Celebrated as Makara Sankramana or Suggi Habba with deep regional traditions.",
+                    "Customs include the preparation and exchange of Ellu-Bella and Sakkare Achchu alongside cattle worship and community fairs."
+                ]
+            },
+            "business_sentiment": {
+                "label": "Positive",
+                "confidence": 0.85,
+                "insights": [
+                    "Active retail engagement for festive foodstuffs, sweets, and corporate gifting.",
+                    "Rural car festivals (jatras) and cattle fairs drive local commerce and tourism."
+                ]
+            },
+            "harvesting_sentiment": {
+                "label": "Mixed",
+                "confidence": 0.75,
+                "insights": [
+                    "Marks the sugarcane and rabi crop harvest season.",
+                    "Paddy yields impacted by rainfall shortfalls, leading to tighter supply to mills and higher retail rice prices."
+                ]
+            },
+            "business_opportunities": [
+                "D2C and retail marketing campaigns centered around traditional sweets and gifting.",
+                "Tourism and hospitality tie-ins for rural jatra fairs."
+            ],
+            "business_risks": [
+                "Reduced paddy yields and rainfall deficits affecting overall agricultural output.",
+                "Higher transport costs contributing to inflationary pressures on staples."
+            ],
+            "evidence_ids": [
+                "T-KA-001",
+                "T-KA-004",
+                "T-KA-008",
+                "T-KA-009",
+                "T-KA-010"
+            ]
+        }
+    ],
+    "data_sources": [
+        {
+            "name": "Hindu Hub",
+            "url": "https://hinduhub.in/guides/makar-sankranti-2027",
+            "purpose": "Regional cultural guide for Sankranti celebrations"
+        },
+        {
+            "name": "GaneshaSpeaks",
+            "url": "https://www.ganeshaspeaks.com/festival-calendars/information/makar-sankranti",
+            "purpose": "Festival calendar and traditional observance data"
+        },
+        {
+            "name": "DatesCal",
+            "url": "https://datescal.com/makar-sankranti",
+            "purpose": "Festival dates and long weekend tracking"
+        },
+        {
+            "name": "Asianet Newsable",
+            "url": "https://newsable.asianetnews.com/india/pongal-makar-sankranti-festive-rush-grips-markets-in-south-india-articleshow-3e7scln",
+            "purpose": "Market rush and consumer retail sentiment reports"
+        },
+        {
+            "name": "Commodity Board",
+            "url": "https://commodity-board.com/storm-hit-andhra-mango-crop-tightens-supply-and-lifts-prices",
+            "purpose": "Agricultural supply and crop market updates"
+        }
+    ],
+    "data_quality": {
+        "collection_period": "2026-12-05",
+        "states_covered": 5,
+        "evidence_count": 48,
+        "limitations": [
+            "Reliance on search-retrieved snippet evidence without independent primary verification.",
+            "Varying degrees of quantitative data availability across agricultural and retail sectors."
+        ]
+    }
+}
